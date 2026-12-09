@@ -1,0 +1,20 @@
+name: Build Friend Finder
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Friend-Finder-mod/friend-finder
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Build
+        run: chmod +x gradlew && ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: friend-finder-jar
+          path: Friend-Finder-mod/friend-finder/build/libs/*.jar
