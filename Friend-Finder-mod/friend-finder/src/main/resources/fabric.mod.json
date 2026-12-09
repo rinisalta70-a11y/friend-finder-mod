@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "friendfinder",
+  "version": "${version}",
+  "name": "Friend Finder",
+  "description": "Add friends, share your location with each other (only if you both turn it on), and follow a small compass arrow to find them on any server.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/friendfinder/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.friendfinder.FriendFinderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
